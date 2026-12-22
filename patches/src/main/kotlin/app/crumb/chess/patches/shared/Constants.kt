@@ -1,6 +1,6 @@
 /*
  * Copyright 2026 PrathxmOp
- * https://github.com/PrathxmOp/CrumPatches
+ * https://github.com/Apol1o-DevOps/crumpatches
  */
 
 package app.crumb.chess.patches.shared

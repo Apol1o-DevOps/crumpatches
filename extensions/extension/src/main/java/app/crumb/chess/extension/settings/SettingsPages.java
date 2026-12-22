@@ -78,9 +78,9 @@ final class SettingsPages {
 
         a.list.addView(a.header("Links"));
         LinearLayout links = a.card();
-        links.addView(urlRow(a, "GitHub Repository", "github.com/PrathxmOp/CrumPatches", "https://github.com/PrathxmOp/CrumPatches"));
+        links.addView(urlRow(a, "GitHub Repository", "github.com/Apol1o-DevOps/crumpatches", "https://github.com/Apol1o-DevOps/crumpatches"));
         links.addView(a.divider(16));
-        links.addView(urlRow(a, "Report an Issue", "Submit bugs or feature requests on GitHub", "https://github.com/PrathxmOp/CrumPatches/issues/new"));
+        links.addView(urlRow(a, "Report an Issue", "Submit bugs or feature requests on GitHub", "https://github.com/Apol1o-DevOps/crumpatches/issues/new"));
         links.addView(a.divider(16));
         links.addView(urlRow(a, "Morphe", "morphe.software", "https://morphe.software"));
         a.list.addView(links, a.cardParams());

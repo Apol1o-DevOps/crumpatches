@@ -1,7 +1,7 @@
 /*
  * Generated data, do not edit: Lichess chess-openings (https://github.com/lichess-org/chess-openings),
  * CC0, 3815 named openings. Ported from PrathxmOp's OpeningBookData
- * (https://github.com/PrathxmOp/CrumPatches, GPL-3.0); the script that generated it was not published.
+ * (https://github.com/Apol1o-DevOps/crumpatches, GPL-3.0); the script that generated it was not published.
  */
 
 package app.crumb.chess.extension.gamereview;

@@ -12,8 +12,8 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/PrathxmOp/CrumPatches/discussions"><img src="https://img.shields.io/badge/Discussions-Join_Community-6e5494?style=flat-square&logo=github" /></a>
-  <a href="https://github.com/PrathxmOp/CrumPatches/releases"><img src="https://img.shields.io/badge/Releases-Latest-green?style=flat-square&logo=github" /></a>
+  <a href="https://github.com/Apol1o-DevOps/crumpatches/discussions"><img src="https://img.shields.io/badge/Discussions-Join_Community-6e5494?style=flat-square&logo=github" /></a>
+  <a href="https://github.com/Apol1o-DevOps/crumpatches/releases"><img src="https://img.shields.io/badge/Releases-Latest-green?style=flat-square&logo=github" /></a>
 </p>
 
 ---
@@ -47,7 +47,7 @@ Control analysis quickly from anywhere inside Chess.com:
 ## 🩹 Patches
 
 <!-- PATCHES_START -->
-> **[v1.22.0](https://github.com/PrathxmOp/CrumPatches/releases/tag/v1.22.0)**&nbsp;&nbsp;•&nbsp;&nbsp;`main`&nbsp;&nbsp;•&nbsp;&nbsp;25 patches total
+> **[v1.22.0](https://github.com/Apol1o-DevOps/crumpatches/releases/tag/v1.22.0)**&nbsp;&nbsp;•&nbsp;&nbsp;`main`&nbsp;&nbsp;•&nbsp;&nbsp;25 patches total
 <details>
 <summary>📦 Chess.com&nbsp;&nbsp;•&nbsp;&nbsp;25 patches</summary>
 <br>
@@ -98,9 +98,9 @@ Control analysis quickly from anywhere inside Chess.com:
 1. Install [**Morphe Manager**](https://morphe.software) on your Android device.
 2. Add this repository as a patch source:
    <p align="center">
-     <a href="https://morphe.software/add-source?github=PrathxmOp/CrumPatches"><b>➕ Add Patches to Morphe Manager</b></a>
+     <a href="https://morphe.software/add-source?github=Apol1o-DevOps/crumpatches"><b>➕ Add Patches to Morphe Manager</b></a>
    </p>
-   Or manually add `https://github.com/PrathxmOp/CrumPatches` under **Patch Sources**.
+   Or manually add `https://github.com/Apol1o-DevOps/crumpatches` under **Patch Sources**.
 3. Select **Chess.com**, choose your patches, and tap **Patch**.
 
 ### Option 2 · Morphe CLI <sup>Advanced</sup>
@@ -135,14 +135,14 @@ If you like these patches, consider supporting development!
 ## 💬 Community
 
 Questions, feedback, or title claims? Reach out:
-- [**GitHub Discussions**](https://github.com/PrathxmOp/CrumPatches/discussions)
+- [**GitHub Discussions**](https://github.com/Apol1o-DevOps/crumpatches/discussions)
 - [**Signal Private Message**](https://signal.me/#eu/5hn89XV1PsUQlPRc0WhEoUEh197WioxzFJj-CTXOGe1Boymy0-FCub3zwWXa_L3a)
 
 ## 📜 Attribution & Credits
 
 This project is created and maintained by [**PrathxmOp**](https://github.com/PrathxmOp), and includes additional features, patches, and fixes derived from / ported from:
 - [**ImNoammm/Noams-Morphe-Patches**](https://github.com/ImNoammm/Noams-Morphe-Patches) (GPL-3.0) — Additional Chess.com patches and `4.10.29` updates (`Board Colors`, `AMOLED`, `Accent`, `Arcade`, `Arrows`, `Custom Home/Tabs`, `Lichess Puzzles`, `Game Review`).
-- [**VenusIsJaded/CrumPatches**](https://github.com/VenusIsJaded/CrumPatches) (GPL-3.0) — Opening book data integration, Lichess puzzle sound fixes, win-probability review math improvements, and coroutine flow bridge enhancements.
+- [**VenusIsJaded/Prathxm-Patches**](https://github.com/VenusIsJaded/Prathxm-Patches) (GPL-3.0) — Opening book data integration, Lichess puzzle sound fixes, win-probability review math improvements, and coroutine flow bridge enhancements.
 - [**MorpheApp**](https://github.com/MorpheApp) — Morphe Patcher & extension framework.
 
 ---

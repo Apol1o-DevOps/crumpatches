@@ -1,6 +1,6 @@
 /*
  * Copyright 2026 PrathxmOp
- * https://github.com/PrathxmOp/CrumPatches
+ * https://github.com/Apol1o-DevOps/crumpatches
  */
 
 package app.crumb.chess.extension.crash;
@@ -243,7 +243,7 @@ public class CrashActivity extends Activity {
         final String finalAppVersion = appVersion;
         btnReport.setOnClickListener(v -> {
             copyToClipboard(diagnosticInfo);
-            String githubUrl = "https://github.com/PrathxmOp/CrumPatches/issues/new";
+            String githubUrl = "https://github.com/Apol1o-DevOps/crumpatches/issues/new";
             String titleParam = "[Crash Report] " + finalAppVersion + " Unexpected Crash";
             try {
                 githubUrl += "?template=bug_report.yml&title=" + URLEncoder.encode(titleParam, "UTF-8");

@@ -7,10 +7,10 @@ patches {
     about {
         name = "CrumPatches"
         description = "Custom Morphe patches for Chess.com — Ad-free experience and local offline engine tools"
-        source = "git@github.com:PrathxmOp/CrumPatches.git"
+        source = "git@github.com:Apol1o-DevOps/crumpatches.git"
         author = "CrumPatches"
-        contact = "github.com/PrathxmOp"
-        website = "github.com/PrathxmOp/CrumPatches"
+        contact = "github.com/Apol1o-DevOps"
+        website = "github.com/Apol1o-DevOps/crumpatches"
         license = "GPLv3"
     }
 }

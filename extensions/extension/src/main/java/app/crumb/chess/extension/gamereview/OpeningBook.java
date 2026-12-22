@@ -1,8 +1,8 @@
 /*
  * Copyright 2026 PrathxmOp
- * https://github.com/PrathxmOp/CrumPatches
+ * https://github.com/Apol1o-DevOps/crumpatches
  *
- * Derived from / ported from https://github.com/VenusIsJaded/CrumPatches (GPL-3.0)
+ * Derived from / ported from https://github.com/VenusIsJaded/Prathxm-Patches (GPL-3.0)
  *
  * Ported into Noam's chess.com patches (GPL-3.0).
  */

@@ -1,6 +1,6 @@
 /*
  * The online-game activity list below is from PrathxmOp's isLiveMatch() fair-play gate.
- * https://github.com/PrathxmOp/CrumPatches (GPL-3.0)
+ * https://github.com/Apol1o-DevOps/crumpatches (GPL-3.0)
  */
 
 package app.crumb.chess.extension.gamereview;
