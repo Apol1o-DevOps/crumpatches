@@ -1,3 +1,9 @@
+## 1.0.0 (2026-12-22)
+
+### ✨ New Features
+
+* rebrand to CrumPatches and enable Stockfish on all boards ([2413f54](https://github.com/Apol1o-DevOps/crumpatches/commit/2413f54b9246150c5a9fa25f385ed188e5c1eef7))
+
 ## [1.22.0](https://github.com/Apol1o-DevOps/crumpatches/compare/v1.21.0...v1.22.0) (2026-12-05)
 
 ### 🐛 Bug Fixes

@@ -47,7 +47,7 @@ Control analysis quickly from anywhere inside Chess.com:
 ## 🩹 Patches
 
 <!-- PATCHES_START -->
-> **[v1.22.0](https://github.com/Apol1o-DevOps/crumpatches/releases/tag/v1.22.0)**&nbsp;&nbsp;•&nbsp;&nbsp;`main`&nbsp;&nbsp;•&nbsp;&nbsp;25 patches total
+> **[v1.0.0](https://github.com/Apol1o-DevOps/crumpatches/releases/tag/v1.0.0)**&nbsp;&nbsp;•&nbsp;&nbsp;`main`&nbsp;&nbsp;•&nbsp;&nbsp;25 patches total
 <details>
 <summary>📦 Chess.com&nbsp;&nbsp;•&nbsp;&nbsp;25 patches</summary>
 <br>
@@ -67,6 +67,7 @@ Control analysis quickly from anywhere inside Chess.com:
 | [Blindfold mode](#blindfold-mode) | Adds a Blindfold mode toggle in CrumPatches and the Quick Menu that hides all pieces on the board while keeping squares, coordinates and moves active. |  |
 | [Board colors](#board-colors) | Choose the board's square colors: your own, or one of chess.com's color themes, on every board of the app. In CrumPatches → Board colors. |  |
 | [Clone Chess.com](#clone-chess-com) | Changes the package name to com.chess.crumb, allowing the patched app to be installed side-by-side with the original Chess.com app. |  |
+| [CrumPatches Settings](#crumpatches-settings) | Adds the redesigned CrumPatches dashboard at the top of the More tab with category filters, patch search, About/Credits screen, and Diagnostics (Force Crash). |  |
 | [Custom titles](#custom-titles) | Applies custom chess titles (GM, IM, BM, etc.) and verified status from the remote database. DM PrathxmOp to request yours. |  |
 | [Customize Home screen](#customize-home-screen) | Choose which tiles and sections the Home screen shows, and the order of the tiles. |  |
 | [Customize bottom bar](#customize-bottom-bar) | Choose the tabs between Home and More (Puzzles, Learn, Watch, Bots, Train, Openings) and their order, in CrumPatches → Bottom bar. |  |
@@ -77,8 +78,7 @@ Control analysis quickly from anywhere inside Chess.com:
 | [Limits as toasts](#limits-as-toasts) | When a free limit is reached (Game Review, puzzles, lessons, drills, videos…) a short toast says so instead of a full-screen Premium offer, and promotional pop-ups are not shown. Nothing is unlocked: the limits stay exactly as they are. |  |
 | [No ads](#no-ads) | Banner, full-screen and game-over ads are not loaded or shown, and neither are their Remove Ads links: the app's own "ads enabled" state and the account's show-ads flag, which are off for members, stay off. |  |
 | [No rating prompts](#no-rating-prompts) | The app doesn't ask you to rate it on Google Play. Switch it in CrumPatches. |  |
-| [CrumPatches Settings](#crumpatches-settings) | Adds the redesigned CrumPatches dashboard at the top of the More tab with category filters, patch search, About/Credits screen, and Diagnostics (Force Crash). |  |
-| [Stockfish analysis](#stockfish-analysis) | Stockfish 19 NNUE offline (arm64): 3-color MultiPV best-move arrows and eval bar on every board, including analysis boards, live and daily games, bot games, archived games, game explorer, and Game Review. Includes Hide Opponent Arrows, optional Mate Announcement banner, and long-press / double-tap top-bar controls. Patching downloads Stockfish 19 (80 MB). |  |
+| [Stockfish analysis](#stockfish-analysis) | Stockfish 19 NNUE offline (arm64): 3-color MultiPV best-move arrows and eval bar on analysis boards, bot games, archived games, game explorer, and Game Review. Includes Hide Opponent Arrows, optional Mate Announcement banner, and long-press / double-tap top-bar controls. Runs on every board, including live and daily games. Patching downloads Stockfish 19 (80 MB). |  |
 | [Time controls under a minute](#time-controls-under-a-minute) | The custom time slider goes below one minute: 10, 15, 20, 30 and 45 seconds, with or without increment, the way the website allows. Labels read "30 sec" and "0:30+1". |  |
 | [Unlimited Game Review](#unlimited-game-review) | Game Review asks who reviews the game: chess.com, Lichess's servers (online, with your Lichess account) or, with the Stockfish analysis patch, Stockfish on your phone (offline, no daily limit). The phone and Lichess judge moves the Lichess way (?! inaccuracies, ? mistakes, ?? blunders, accuracy and centipawn loss) in chess.com's own review screen, and the phone marks the moves Lichess leaves unmarked Best, Excellent or Good, as chess.com does. |  |
 | [Unlimited Play Coach](#unlimited-play-coach) | Removes the one-free-game-per-day limit on Play Coach, a bot-only practice mode. |  |
